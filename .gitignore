@@ -1,0 +1,26 @@
+/node_modules/
+/dist/
+/.vite/
+/.env
+/.env.*
+!.env.example
+*.log
+
+# Local client materials, credentials and work in progress
+/_pdfimg/
+/design/
+/docs/
+/src/admin/
+/src/css/admin.css
+/src/css/promo.css
+/scripts/maps/
+/scripts/pdf-*.mjs
+/scripts/inspect-fonts.mjs
+/scripts/make-plots.mjs
+/_author_*.mjs
+/*.docx
+/*.pdf
+/*.univer
+/logo_alpha.png
+/logo.webp
+/rule.png

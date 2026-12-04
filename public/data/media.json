@@ -1,0 +1,4968 @@
+{
+  "generated": "2026-12-04T09:45:20.232Z",
+  "houses": {
+    "h127": {
+      "available": true,
+      "area": 127,
+      "sourceDir": "127 кв.м",
+      "renders": [
+        {
+          "id": "127-vhod",
+          "source": "Объекты/127 кв.м/Рендеры/127 Вход.jpg",
+          "w": 1920,
+          "h": 1434,
+          "ratio": 0.7469,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h127/renders/127-vhod-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h127/renders/127-vhod-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h127/renders/127-vhod-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "127-zadniy-dvor",
+          "source": "Объекты/127 кв.м/Рендеры/127 Задний двор.jpg",
+          "w": 1920,
+          "h": 1434,
+          "ratio": 0.7469,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h127/renders/127-zadniy-dvor-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h127/renders/127-zadniy-dvor-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h127/renders/127-zadniy-dvor-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "127-kv-m",
+          "source": "Объекты/127 кв.м/Рендеры/127 кв.м..jpg",
+          "w": 1920,
+          "h": 1440,
+          "ratio": 0.75,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h127/renders/127-kv-m-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h127/renders/127-kv-m-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h127/renders/127-kv-m-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "127-ugol-levyy",
+          "source": "Объекты/127 кв.м/Рендеры/127 Угол левый.jpg",
+          "w": 1920,
+          "h": 1434,
+          "ratio": 0.7469,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h127/renders/127-ugol-levyy-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h127/renders/127-ugol-levyy-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h127/renders/127-ugol-levyy-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "127-ugol-pravyy",
+          "source": "Объекты/127 кв.м/Рендеры/127 Угол правый.jpg",
+          "w": 1920,
+          "h": 1434,
+          "ratio": 0.7469,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h127/renders/127-ugol-pravyy-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h127/renders/127-ugol-pravyy-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h127/renders/127-ugol-pravyy-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "127-new",
+          "source": "Объекты/127 кв.м/Рендеры/127 new.jpg",
+          "w": 1920,
+          "h": 1434,
+          "ratio": 0.7469,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h127/renders/127-new-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h127/renders/127-new-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h127/renders/127-new-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "127-3",
+          "source": "Объекты/127 кв.м/Рендеры/127_3.jpg",
+          "w": 1920,
+          "h": 1080,
+          "ratio": 0.5625,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h127/renders/127-3-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h127/renders/127-3-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h127/renders/127-3-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "127-4",
+          "source": "Объекты/127 кв.м/Рендеры/127_4.jpg",
+          "w": 1920,
+          "h": 1080,
+          "ratio": 0.5625,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h127/renders/127-4-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h127/renders/127-4-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h127/renders/127-4-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "127-5",
+          "source": "Объекты/127 кв.м/Рендеры/127_5.jpg",
+          "w": 1920,
+          "h": 1080,
+          "ratio": 0.5625,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h127/renders/127-5-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h127/renders/127-5-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h127/renders/127-5-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "127-6",
+          "source": "Объекты/127 кв.м/Рендеры/127_6.jpg",
+          "w": 1920,
+          "h": 1434,
+          "ratio": 0.7469,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h127/renders/127-6-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h127/renders/127-6-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h127/renders/127-6-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "127-7",
+          "source": "Объекты/127 кв.м/Рендеры/127_7.jpg",
+          "w": 1920,
+          "h": 1434,
+          "ratio": 0.7469,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h127/renders/127-7-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h127/renders/127-7-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h127/renders/127-7-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "127-8",
+          "source": "Объекты/127 кв.м/Рендеры/127_8.jpg",
+          "w": 1920,
+          "h": 1440,
+          "ratio": 0.75,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h127/renders/127-8-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h127/renders/127-8-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h127/renders/127-8-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "127-9",
+          "source": "Объекты/127 кв.м/Рендеры/127_9.jpg",
+          "w": 1920,
+          "h": 1440,
+          "ratio": 0.75,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h127/renders/127-9-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h127/renders/127-9-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h127/renders/127-9-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "127-10",
+          "source": "Объекты/127 кв.м/Рендеры/127_10.jpg",
+          "w": 1920,
+          "h": 1434,
+          "ratio": 0.7469,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h127/renders/127-10-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h127/renders/127-10-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h127/renders/127-10-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "127-11",
+          "source": "Объекты/127 кв.м/Рендеры/127_11.jpg",
+          "w": 1920,
+          "h": 1440,
+          "ratio": 0.75,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h127/renders/127-11-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h127/renders/127-11-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h127/renders/127-11-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "127-12",
+          "source": "Объекты/127 кв.м/Рендеры/127_12.jpg",
+          "w": 1920,
+          "h": 1440,
+          "ratio": 0.75,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h127/renders/127-12-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h127/renders/127-12-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h127/renders/127-12-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "127-13",
+          "source": "Объекты/127 кв.м/Рендеры/127_13.jpg",
+          "w": 1920,
+          "h": 1434,
+          "ratio": 0.7469,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h127/renders/127-13-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h127/renders/127-13-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h127/renders/127-13-1920.webp"
+            }
+          ]
+        }
+      ],
+      "photos": [
+        {
+          "id": "2da552c1-7273-4cf1-9a64-0ab4a0e899d9",
+          "source": "Объекты/127 кв.м/Фото/2da552c1-7273-4cf1-9a64-0ab4a0e899d9.jpg",
+          "w": 1086,
+          "h": 1448,
+          "ratio": 1.3333,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h127/photos/2da552c1-7273-4cf1-9a64-0ab4a0e899d9-640.webp"
+            },
+            {
+              "w": 1086,
+              "src": "/img/houses/h127/photos/2da552c1-7273-4cf1-9a64-0ab4a0e899d9-1086.webp"
+            }
+          ]
+        },
+        {
+          "id": "04976822-93c6-4831-85cd-7c8dcdee9dda",
+          "source": "Объекты/127 кв.м/Фото/04976822-93c6-4831-85cd-7c8dcdee9dda.jpg",
+          "w": 1448,
+          "h": 1086,
+          "ratio": 0.75,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h127/photos/04976822-93c6-4831-85cd-7c8dcdee9dda-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h127/photos/04976822-93c6-4831-85cd-7c8dcdee9dda-1280.webp"
+            },
+            {
+              "w": 1448,
+              "src": "/img/houses/h127/photos/04976822-93c6-4831-85cd-7c8dcdee9dda-1448.webp"
+            }
+          ]
+        },
+        {
+          "id": "leto-2026",
+          "source": "Объекты/127 кв.м/Фото/лето 2026.jpg",
+          "w": 1920,
+          "h": 1372,
+          "ratio": 0.7146,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h127/photos/leto-2026-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h127/photos/leto-2026-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h127/photos/leto-2026-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "a-perviy-001-compressed",
+          "source": "Объекты/127 кв.м/Фото/a-perviy_001-compressed.jpg",
+          "w": 1920,
+          "h": 1280,
+          "ratio": 0.6667,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h127/photos/a-perviy-001-compressed-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h127/photos/a-perviy-001-compressed-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h127/photos/a-perviy-001-compressed-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "a-perviy-002-compressed",
+          "source": "Объекты/127 кв.м/Фото/a-perviy_002-compressed.jpg",
+          "w": 1920,
+          "h": 1280,
+          "ratio": 0.6667,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h127/photos/a-perviy-002-compressed-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h127/photos/a-perviy-002-compressed-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h127/photos/a-perviy-002-compressed-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "a-perviy-003-compressed",
+          "source": "Объекты/127 кв.м/Фото/a-perviy_003-compressed.jpg",
+          "w": 1200,
+          "h": 1800,
+          "ratio": 1.5,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h127/photos/a-perviy-003-compressed-640.webp"
+            },
+            {
+              "w": 1200,
+              "src": "/img/houses/h127/photos/a-perviy-003-compressed-1200.webp"
+            }
+          ]
+        },
+        {
+          "id": "a-perviy-004-compressed",
+          "source": "Объекты/127 кв.м/Фото/a-perviy_004-compressed.jpg",
+          "w": 1920,
+          "h": 1280,
+          "ratio": 0.6667,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h127/photos/a-perviy-004-compressed-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h127/photos/a-perviy-004-compressed-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h127/photos/a-perviy-004-compressed-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "a-perviy-005-compressed",
+          "source": "Объекты/127 кв.м/Фото/a-perviy_005-compressed.jpg",
+          "w": 1920,
+          "h": 1280,
+          "ratio": 0.6667,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h127/photos/a-perviy-005-compressed-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h127/photos/a-perviy-005-compressed-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h127/photos/a-perviy-005-compressed-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "a-perviy-006-compressed",
+          "source": "Объекты/127 кв.м/Фото/a-perviy_006-compressed.jpg",
+          "w": 1920,
+          "h": 1280,
+          "ratio": 0.6667,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h127/photos/a-perviy-006-compressed-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h127/photos/a-perviy-006-compressed-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h127/photos/a-perviy-006-compressed-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "a-perviy-007-compressed",
+          "source": "Объекты/127 кв.м/Фото/a-perviy_007-compressed.jpg",
+          "w": 1200,
+          "h": 1800,
+          "ratio": 1.5,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h127/photos/a-perviy-007-compressed-640.webp"
+            },
+            {
+              "w": 1200,
+              "src": "/img/houses/h127/photos/a-perviy-007-compressed-1200.webp"
+            }
+          ]
+        },
+        {
+          "id": "a-perviy-008-compressed",
+          "source": "Объекты/127 кв.м/Фото/a-perviy_008-compressed.jpg",
+          "w": 1920,
+          "h": 1280,
+          "ratio": 0.6667,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h127/photos/a-perviy-008-compressed-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h127/photos/a-perviy-008-compressed-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h127/photos/a-perviy-008-compressed-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "a-perviy-009-compressed",
+          "source": "Объекты/127 кв.м/Фото/a-perviy_009-compressed.jpg",
+          "w": 1920,
+          "h": 1280,
+          "ratio": 0.6667,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h127/photos/a-perviy-009-compressed-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h127/photos/a-perviy-009-compressed-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h127/photos/a-perviy-009-compressed-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "a-perviy-015-compressed",
+          "source": "Объекты/127 кв.м/Фото/a-perviy_015-compressed.jpg",
+          "w": 1200,
+          "h": 1800,
+          "ratio": 1.5,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h127/photos/a-perviy-015-compressed-640.webp"
+            },
+            {
+              "w": 1200,
+              "src": "/img/houses/h127/photos/a-perviy-015-compressed-1200.webp"
+            }
+          ]
+        },
+        {
+          "id": "a-perviy-017-compressed",
+          "source": "Объекты/127 кв.м/Фото/a-perviy_017-compressed.jpg",
+          "w": 1200,
+          "h": 1800,
+          "ratio": 1.5,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h127/photos/a-perviy-017-compressed-640.webp"
+            },
+            {
+              "w": 1200,
+              "src": "/img/houses/h127/photos/a-perviy-017-compressed-1200.webp"
+            }
+          ]
+        },
+        {
+          "id": "a-perviy-018-compressed",
+          "source": "Объекты/127 кв.м/Фото/a-perviy_018-compressed.jpg",
+          "w": 1920,
+          "h": 1280,
+          "ratio": 0.6667,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h127/photos/a-perviy-018-compressed-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h127/photos/a-perviy-018-compressed-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h127/photos/a-perviy-018-compressed-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "a-perviy-019-compressed",
+          "source": "Объекты/127 кв.м/Фото/a-perviy_019-compressed.jpg",
+          "w": 1920,
+          "h": 1280,
+          "ratio": 0.6667,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h127/photos/a-perviy-019-compressed-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h127/photos/a-perviy-019-compressed-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h127/photos/a-perviy-019-compressed-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "a-perviy-020-compressed",
+          "source": "Объекты/127 кв.м/Фото/a-perviy_020-compressed.jpg",
+          "w": 1920,
+          "h": 1280,
+          "ratio": 0.6667,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h127/photos/a-perviy-020-compressed-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h127/photos/a-perviy-020-compressed-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h127/photos/a-perviy-020-compressed-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "a-perviy-022-compressed",
+          "source": "Объекты/127 кв.м/Фото/a-perviy_022-compressed.jpg",
+          "w": 1200,
+          "h": 1800,
+          "ratio": 1.5,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h127/photos/a-perviy-022-compressed-640.webp"
+            },
+            {
+              "w": 1200,
+              "src": "/img/houses/h127/photos/a-perviy-022-compressed-1200.webp"
+            }
+          ]
+        },
+        {
+          "id": "c02b4437-00a3-48bd-bd0c-3b3ac9f3351e",
+          "source": "Объекты/127 кв.м/Фото/c02b4437-00a3-48bd-bd0c-3b3ac9f3351e.jpg",
+          "w": 1448,
+          "h": 1086,
+          "ratio": 0.75,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h127/photos/c02b4437-00a3-48bd-bd0c-3b3ac9f3351e-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h127/photos/c02b4437-00a3-48bd-bd0c-3b3ac9f3351e-1280.webp"
+            },
+            {
+              "w": 1448,
+              "src": "/img/houses/h127/photos/c02b4437-00a3-48bd-bd0c-3b3ac9f3351e-1448.webp"
+            }
+          ]
+        },
+        {
+          "id": "f7c950a4-c684-40ab-9b63-2b6ff72a8081",
+          "source": "Объекты/127 кв.м/Фото/f7c950a4-c684-40ab-9b63-2b6ff72a8081.jpg",
+          "w": 1448,
+          "h": 1086,
+          "ratio": 0.75,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h127/photos/f7c950a4-c684-40ab-9b63-2b6ff72a8081-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h127/photos/f7c950a4-c684-40ab-9b63-2b6ff72a8081-1280.webp"
+            },
+            {
+              "w": 1448,
+              "src": "/img/houses/h127/photos/f7c950a4-c684-40ab-9b63-2b6ff72a8081-1448.webp"
+            }
+          ]
+        }
+      ],
+      "plans": [
+        {
+          "id": "127-planirovka-png",
+          "source": "Объекты/127 кв.м/Планировка/127 планировка png.png",
+          "w": 1588,
+          "h": 1191,
+          "ratio": 0.75,
+          "sizes": [
+            {
+              "w": 800,
+              "src": "/img/houses/h127/plans/127-planirovka-png-800.webp"
+            },
+            {
+              "w": 1588,
+              "src": "/img/houses/h127/plans/127-planirovka-png-1588.webp"
+            }
+          ]
+        },
+        {
+          "id": "127-planirovka",
+          "source": "Объекты/127 кв.м/Планировка/127 планировка.jpg",
+          "w": 1587,
+          "h": 1190,
+          "ratio": 0.7498,
+          "sizes": [
+            {
+              "w": 800,
+              "src": "/img/houses/h127/plans/127-planirovka-800.webp"
+            },
+            {
+              "w": 1587,
+              "src": "/img/houses/h127/plans/127-planirovka-1587.webp"
+            }
+          ]
+        }
+      ]
+    },
+    "h133": {
+      "available": true,
+      "area": 133,
+      "sourceDir": "133 кв.м",
+      "renders": [
+        {
+          "id": "133-vhod",
+          "source": "Объекты/133 кв.м/Рендеры/133 Вход.jpg",
+          "w": 1920,
+          "h": 1434,
+          "ratio": 0.7469,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h133/renders/133-vhod-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h133/renders/133-vhod-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h133/renders/133-vhod-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "133-zadniy-dvor",
+          "source": "Объекты/133 кв.м/Рендеры/133 Задний двор.jpg",
+          "w": 1920,
+          "h": 1434,
+          "ratio": 0.7469,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h133/renders/133-zadniy-dvor-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h133/renders/133-zadniy-dvor-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h133/renders/133-zadniy-dvor-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "133-kv-m",
+          "source": "Объекты/133 кв.м/Рендеры/133 кв.м..jpg",
+          "w": 1587,
+          "h": 1190,
+          "ratio": 0.7498,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h133/renders/133-kv-m-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h133/renders/133-kv-m-1280.webp"
+            },
+            {
+              "w": 1587,
+              "src": "/img/houses/h133/renders/133-kv-m-1587.webp"
+            }
+          ]
+        },
+        {
+          "id": "133-levyy-ugol",
+          "source": "Объекты/133 кв.м/Рендеры/133 Левый угол.jpg",
+          "w": 1920,
+          "h": 1434,
+          "ratio": 0.7469,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h133/renders/133-levyy-ugol-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h133/renders/133-levyy-ugol-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h133/renders/133-levyy-ugol-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "133-render-1",
+          "source": "Объекты/133 кв.м/Рендеры/133 Рендер 1.jpg",
+          "w": 1776,
+          "h": 1332,
+          "ratio": 0.75,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h133/renders/133-render-1-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h133/renders/133-render-1-1280.webp"
+            },
+            {
+              "w": 1776,
+              "src": "/img/houses/h133/renders/133-render-1-1776.webp"
+            }
+          ]
+        },
+        {
+          "id": "133-render-3",
+          "source": "Объекты/133 кв.м/Рендеры/133 Рендер 3.jpg",
+          "w": 1920,
+          "h": 1440,
+          "ratio": 0.75,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h133/renders/133-render-3-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h133/renders/133-render-3-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h133/renders/133-render-3-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "133-render-4",
+          "source": "Объекты/133 кв.м/Рендеры/133 Рендер 4.jpg",
+          "w": 1920,
+          "h": 1440,
+          "ratio": 0.75,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h133/renders/133-render-4-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h133/renders/133-render-4-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h133/renders/133-render-4-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "133-render-52",
+          "source": "Объекты/133 кв.м/Рендеры/133 Рендер 52.jpg",
+          "w": 1712,
+          "h": 1284,
+          "ratio": 0.75,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h133/renders/133-render-52-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h133/renders/133-render-52-1280.webp"
+            },
+            {
+              "w": 1712,
+              "src": "/img/houses/h133/renders/133-render-52-1712.webp"
+            }
+          ]
+        },
+        {
+          "id": "133-ugol-pravyy",
+          "source": "Объекты/133 кв.м/Рендеры/133 Угол правый.jpg",
+          "w": 1920,
+          "h": 1434,
+          "ratio": 0.7469,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h133/renders/133-ugol-pravyy-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h133/renders/133-ugol-pravyy-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h133/renders/133-ugol-pravyy-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "133-new",
+          "source": "Объекты/133 кв.м/Рендеры/133 new.jpg",
+          "w": 1317,
+          "h": 988,
+          "ratio": 0.7502,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h133/renders/133-new-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h133/renders/133-new-1280.webp"
+            },
+            {
+              "w": 1317,
+              "src": "/img/houses/h133/renders/133-new-1317.webp"
+            }
+          ]
+        }
+      ],
+      "photos": [],
+      "plans": [
+        {
+          "id": "133-planirovka-2d",
+          "source": "Объекты/133 кв.м/Планировка/133 планировка 2д.png",
+          "w": 2400,
+          "h": 1800,
+          "ratio": 0.75,
+          "sizes": [
+            {
+              "w": 800,
+              "src": "/img/houses/h133/plans/133-planirovka-2d-800.webp"
+            },
+            {
+              "w": 1600,
+              "src": "/img/houses/h133/plans/133-planirovka-2d-1600.webp"
+            },
+            {
+              "w": 2200,
+              "src": "/img/houses/h133/plans/133-planirovka-2d-2200.webp"
+            }
+          ]
+        },
+        {
+          "id": "133-planirovka-png",
+          "source": "Объекты/133 кв.м/Планировка/133 планировка png.png",
+          "w": 2400,
+          "h": 1792,
+          "ratio": 0.7467,
+          "sizes": [
+            {
+              "w": 800,
+              "src": "/img/houses/h133/plans/133-planirovka-png-800.webp"
+            },
+            {
+              "w": 1600,
+              "src": "/img/houses/h133/plans/133-planirovka-png-1600.webp"
+            },
+            {
+              "w": 2200,
+              "src": "/img/houses/h133/plans/133-planirovka-png-2200.webp"
+            }
+          ]
+        },
+        {
+          "id": "133-planirovka",
+          "source": "Объекты/133 кв.м/Планировка/133 планировка.jpg",
+          "w": 2383,
+          "h": 1772,
+          "ratio": 0.7436,
+          "sizes": [
+            {
+              "w": 800,
+              "src": "/img/houses/h133/plans/133-planirovka-800.webp"
+            },
+            {
+              "w": 1600,
+              "src": "/img/houses/h133/plans/133-planirovka-1600.webp"
+            },
+            {
+              "w": 2200,
+              "src": "/img/houses/h133/plans/133-planirovka-2200.webp"
+            }
+          ]
+        }
+      ]
+    },
+    "h135": {
+      "available": true,
+      "area": 135,
+      "sourceDir": "135 кв.м",
+      "renders": [
+        {
+          "id": "135-zadniy-dvor",
+          "source": "Объекты/135 кв.м/Рендеры/135 Задний двор.jpg",
+          "w": 1920,
+          "h": 1434,
+          "ratio": 0.7469,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h135/renders/135-zadniy-dvor-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h135/renders/135-zadniy-dvor-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h135/renders/135-zadniy-dvor-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "135-kv-m",
+          "source": "Объекты/135 кв.м/Рендеры/135 кв.м.jpg",
+          "w": 1587,
+          "h": 1190,
+          "ratio": 0.7498,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h135/renders/135-kv-m-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h135/renders/135-kv-m-1280.webp"
+            },
+            {
+              "w": 1587,
+              "src": "/img/houses/h135/renders/135-kv-m-1587.webp"
+            }
+          ]
+        },
+        {
+          "id": "135-render-1",
+          "source": "Объекты/135 кв.м/Рендеры/135 Рендер 1.jpg",
+          "w": 1200,
+          "h": 896,
+          "ratio": 0.7467,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h135/renders/135-render-1-640.webp"
+            },
+            {
+              "w": 1200,
+              "src": "/img/houses/h135/renders/135-render-1-1200.webp"
+            }
+          ]
+        },
+        {
+          "id": "135-render-2",
+          "source": "Объекты/135 кв.м/Рендеры/135 Рендер 2.jpg",
+          "w": 1448,
+          "h": 1086,
+          "ratio": 0.75,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h135/renders/135-render-2-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h135/renders/135-render-2-1280.webp"
+            },
+            {
+              "w": 1448,
+              "src": "/img/houses/h135/renders/135-render-2-1448.webp"
+            }
+          ]
+        },
+        {
+          "id": "135-render-3",
+          "source": "Объекты/135 кв.м/Рендеры/135 Рендер 3.jpg",
+          "w": 1397,
+          "h": 1048,
+          "ratio": 0.7502,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h135/renders/135-render-3-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h135/renders/135-render-3-1280.webp"
+            },
+            {
+              "w": 1397,
+              "src": "/img/houses/h135/renders/135-render-3-1397.webp"
+            }
+          ]
+        }
+      ],
+      "photos": [],
+      "plans": [
+        {
+          "id": "135-planirovka-2d",
+          "source": "Объекты/135 кв.м/Планировка/135 планировка 2д.png",
+          "w": 2400,
+          "h": 1800,
+          "ratio": 0.75,
+          "sizes": [
+            {
+              "w": 800,
+              "src": "/img/houses/h135/plans/135-planirovka-2d-800.webp"
+            },
+            {
+              "w": 1600,
+              "src": "/img/houses/h135/plans/135-planirovka-2d-1600.webp"
+            },
+            {
+              "w": 2200,
+              "src": "/img/houses/h135/plans/135-planirovka-2d-2200.webp"
+            }
+          ]
+        },
+        {
+          "id": "135-planirovka-png",
+          "source": "Объекты/135 кв.м/Планировка/135 планировка png.png",
+          "w": 1200,
+          "h": 896,
+          "ratio": 0.7467,
+          "sizes": [
+            {
+              "w": 800,
+              "src": "/img/houses/h135/plans/135-planirovka-png-800.webp"
+            },
+            {
+              "w": 1200,
+              "src": "/img/houses/h135/plans/135-planirovka-png-1200.webp"
+            }
+          ]
+        },
+        {
+          "id": "135-planirovka",
+          "source": "Объекты/135 кв.м/Планировка/135 планировка.png",
+          "w": 1200,
+          "h": 896,
+          "ratio": 0.7467,
+          "sizes": [
+            {
+              "w": 800,
+              "src": "/img/houses/h135/plans/135-planirovka-800.webp"
+            },
+            {
+              "w": 1200,
+              "src": "/img/houses/h135/plans/135-planirovka-1200.webp"
+            }
+          ]
+        }
+      ]
+    },
+    "h150": {
+      "available": true,
+      "area": 150,
+      "sourceDir": "160 кв.м",
+      "renders": [
+        {
+          "id": "160-vhod",
+          "source": "Объекты/160 кв.м/Рендеры/160 Вход.jpg",
+          "w": 1920,
+          "h": 1434,
+          "ratio": 0.7469,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h150/renders/160-vhod-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h150/renders/160-vhod-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h150/renders/160-vhod-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "160-zadniy-dvor",
+          "source": "Объекты/160 кв.м/Рендеры/160 Задний двор.jpg",
+          "w": 1920,
+          "h": 1434,
+          "ratio": 0.7469,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h150/renders/160-zadniy-dvor-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h150/renders/160-zadniy-dvor-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h150/renders/160-zadniy-dvor-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "160-kv-m",
+          "source": "Объекты/160 кв.м/Рендеры/160 кв.м..jpg",
+          "w": 1587,
+          "h": 1190,
+          "ratio": 0.7498,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h150/renders/160-kv-m-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h150/renders/160-kv-m-1280.webp"
+            },
+            {
+              "w": 1587,
+              "src": "/img/houses/h150/renders/160-kv-m-1587.webp"
+            }
+          ]
+        },
+        {
+          "id": "160-levyy-ugol",
+          "source": "Объекты/160 кв.м/Рендеры/160 Левый угол.jpg",
+          "w": 1920,
+          "h": 1434,
+          "ratio": 0.7469,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h150/renders/160-levyy-ugol-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h150/renders/160-levyy-ugol-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h150/renders/160-levyy-ugol-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "160-pravyy-ugol",
+          "source": "Объекты/160 кв.м/Рендеры/160 Правый угол.jpg",
+          "w": 1920,
+          "h": 1434,
+          "ratio": 0.7469,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h150/renders/160-pravyy-ugol-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h150/renders/160-pravyy-ugol-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h150/renders/160-pravyy-ugol-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "160-new",
+          "source": "Объекты/160 кв.м/Рендеры/160 new.jpg",
+          "w": 1369,
+          "h": 1027,
+          "ratio": 0.7502,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h150/renders/160-new-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h150/renders/160-new-1280.webp"
+            },
+            {
+              "w": 1369,
+              "src": "/img/houses/h150/renders/160-new-1369.webp"
+            }
+          ]
+        },
+        {
+          "id": "160-3",
+          "source": "Объекты/160 кв.м/Рендеры/160_3.jpg",
+          "w": 848,
+          "h": 1264,
+          "ratio": 1.4906,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h150/renders/160-3-640.webp"
+            },
+            {
+              "w": 848,
+              "src": "/img/houses/h150/renders/160-3-848.webp"
+            }
+          ]
+        },
+        {
+          "id": "160-4",
+          "source": "Объекты/160 кв.м/Рендеры/160_4.jpg",
+          "w": 1200,
+          "h": 896,
+          "ratio": 0.7467,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h150/renders/160-4-640.webp"
+            },
+            {
+              "w": 1200,
+              "src": "/img/houses/h150/renders/160-4-1200.webp"
+            }
+          ]
+        },
+        {
+          "id": "160-5",
+          "source": "Объекты/160 кв.м/Рендеры/160_5.jpg",
+          "w": 1200,
+          "h": 896,
+          "ratio": 0.7467,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h150/renders/160-5-640.webp"
+            },
+            {
+              "w": 1200,
+              "src": "/img/houses/h150/renders/160-5-1200.webp"
+            }
+          ]
+        },
+        {
+          "id": "160-6",
+          "source": "Объекты/160 кв.м/Рендеры/160_6.jpg",
+          "w": 1264,
+          "h": 848,
+          "ratio": 0.6709,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h150/renders/160-6-640.webp"
+            },
+            {
+              "w": 1264,
+              "src": "/img/houses/h150/renders/160-6-1264.webp"
+            }
+          ]
+        },
+        {
+          "id": "160-7",
+          "source": "Объекты/160 кв.м/Рендеры/160_7.jpg",
+          "w": 1920,
+          "h": 1080,
+          "ratio": 0.5625,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h150/renders/160-7-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h150/renders/160-7-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h150/renders/160-7-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "160-8",
+          "source": "Объекты/160 кв.м/Рендеры/160_8.jpg",
+          "w": 1920,
+          "h": 1080,
+          "ratio": 0.5625,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h150/renders/160-8-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h150/renders/160-8-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h150/renders/160-8-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "160-9",
+          "source": "Объекты/160 кв.м/Рендеры/160_9.jpg",
+          "w": 1920,
+          "h": 1080,
+          "ratio": 0.5625,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h150/renders/160-9-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h150/renders/160-9-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h150/renders/160-9-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "160-10",
+          "source": "Объекты/160 кв.м/Рендеры/160_10.jpg",
+          "w": 1920,
+          "h": 1080,
+          "ratio": 0.5625,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h150/renders/160-10-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h150/renders/160-10-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h150/renders/160-10-1920.webp"
+            }
+          ]
+        }
+      ],
+      "photos": [
+        {
+          "id": "a-perviy-021-compressed",
+          "source": "Объекты/160 кв.м/Фото/a-perviy_021-compressed.jpg",
+          "w": 1920,
+          "h": 1280,
+          "ratio": 0.6667,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h150/photos/a-perviy-021-compressed-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h150/photos/a-perviy-021-compressed-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h150/photos/a-perviy-021-compressed-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "a-perviy-022-compressed",
+          "source": "Объекты/160 кв.м/Фото/a-perviy_022-compressed.jpg",
+          "w": 1920,
+          "h": 2880,
+          "ratio": 1.5,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h150/photos/a-perviy-022-compressed-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h150/photos/a-perviy-022-compressed-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h150/photos/a-perviy-022-compressed-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "a-perviy-023-compressed",
+          "source": "Объекты/160 кв.м/Фото/a-perviy_023-compressed.jpg",
+          "w": 1920,
+          "h": 2880,
+          "ratio": 1.5,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h150/photos/a-perviy-023-compressed-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h150/photos/a-perviy-023-compressed-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h150/photos/a-perviy-023-compressed-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "a-perviy-024-compressed",
+          "source": "Объекты/160 кв.м/Фото/a-perviy_024-compressed.jpg",
+          "w": 1920,
+          "h": 2880,
+          "ratio": 1.5,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h150/photos/a-perviy-024-compressed-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h150/photos/a-perviy-024-compressed-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h150/photos/a-perviy-024-compressed-1920.webp"
+            }
+          ]
+        }
+      ],
+      "plans": [
+        {
+          "id": "160-planirovka-2d-1",
+          "source": "Объекты/160 кв.м/Планировка/160 планировка 2д 1.jpg",
+          "w": 792,
+          "h": 768,
+          "ratio": 0.9697,
+          "sizes": [
+            {
+              "w": 792,
+              "src": "/img/houses/h150/plans/160-planirovka-2d-1-792.webp"
+            }
+          ]
+        },
+        {
+          "id": "160-planirovka-2d-2",
+          "source": "Объекты/160 кв.м/Планировка/160 планировка 2д 2.jpg",
+          "w": 817,
+          "h": 889,
+          "ratio": 1.0881,
+          "sizes": [
+            {
+              "w": 800,
+              "src": "/img/houses/h150/plans/160-planirovka-2d-2-800.webp"
+            },
+            {
+              "w": 817,
+              "src": "/img/houses/h150/plans/160-planirovka-2d-2-817.webp"
+            }
+          ]
+        },
+        {
+          "id": "160-planirovka-png",
+          "source": "Объекты/160 кв.м/Планировка/160 планировка png.png",
+          "w": 1200,
+          "h": 896,
+          "ratio": 0.7467,
+          "sizes": [
+            {
+              "w": 800,
+              "src": "/img/houses/h150/plans/160-planirovka-png-800.webp"
+            },
+            {
+              "w": 1200,
+              "src": "/img/houses/h150/plans/160-planirovka-png-1200.webp"
+            }
+          ]
+        },
+        {
+          "id": "160-planirovka",
+          "source": "Объекты/160 кв.м/Планировка/160 планировка.png",
+          "w": 1200,
+          "h": 896,
+          "ratio": 0.7467,
+          "sizes": [
+            {
+              "w": 800,
+              "src": "/img/houses/h150/plans/160-planirovka-800.webp"
+            },
+            {
+              "w": 1200,
+              "src": "/img/houses/h150/plans/160-planirovka-1200.webp"
+            }
+          ]
+        }
+      ]
+    },
+    "h180": {
+      "available": true,
+      "area": 180,
+      "sourceDir": "180 кв.м",
+      "renders": [
+        {
+          "id": "180-vhod",
+          "source": "Объекты/180 кв.м/Рендеры/180 Вход.jpg",
+          "w": 1920,
+          "h": 1434,
+          "ratio": 0.7469,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h180/renders/180-vhod-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h180/renders/180-vhod-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h180/renders/180-vhod-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "180-zadniy-vhod",
+          "source": "Объекты/180 кв.м/Рендеры/180 Задний вход.jpg",
+          "w": 1920,
+          "h": 1434,
+          "ratio": 0.7469,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h180/renders/180-zadniy-vhod-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h180/renders/180-zadniy-vhod-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h180/renders/180-zadniy-vhod-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "180-kv-m",
+          "source": "Объекты/180 кв.м/Рендеры/180 кв.м..jpg",
+          "w": 1587,
+          "h": 1190,
+          "ratio": 0.7498,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h180/renders/180-kv-m-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h180/renders/180-kv-m-1280.webp"
+            },
+            {
+              "w": 1587,
+              "src": "/img/houses/h180/renders/180-kv-m-1587.webp"
+            }
+          ]
+        },
+        {
+          "id": "180-levyy-ugol",
+          "source": "Объекты/180 кв.м/Рендеры/180 Левый угол.jpg",
+          "w": 1920,
+          "h": 1434,
+          "ratio": 0.7469,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h180/renders/180-levyy-ugol-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h180/renders/180-levyy-ugol-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h180/renders/180-levyy-ugol-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "180-pravyy-ugol",
+          "source": "Объекты/180 кв.м/Рендеры/180 Правый угол.jpg",
+          "w": 1920,
+          "h": 1434,
+          "ratio": 0.7469,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h180/renders/180-pravyy-ugol-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h180/renders/180-pravyy-ugol-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h180/renders/180-pravyy-ugol-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "180-new",
+          "source": "Объекты/180 кв.м/Рендеры/180 new.jpg",
+          "w": 1254,
+          "h": 941,
+          "ratio": 0.7504,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h180/renders/180-new-640.webp"
+            },
+            {
+              "w": 1254,
+              "src": "/img/houses/h180/renders/180-new-1254.webp"
+            }
+          ]
+        },
+        {
+          "id": "180-3",
+          "source": "Объекты/180 кв.м/Рендеры/180_3.jpg",
+          "w": 1200,
+          "h": 896,
+          "ratio": 0.7467,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h180/renders/180-3-640.webp"
+            },
+            {
+              "w": 1200,
+              "src": "/img/houses/h180/renders/180-3-1200.webp"
+            }
+          ]
+        },
+        {
+          "id": "180-4",
+          "source": "Объекты/180 кв.м/Рендеры/180_4.jpg",
+          "w": 1200,
+          "h": 896,
+          "ratio": 0.7467,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h180/renders/180-4-640.webp"
+            },
+            {
+              "w": 1200,
+              "src": "/img/houses/h180/renders/180-4-1200.webp"
+            }
+          ]
+        },
+        {
+          "id": "180-5",
+          "source": "Объекты/180 кв.м/Рендеры/180_5.jpg",
+          "w": 1200,
+          "h": 896,
+          "ratio": 0.7467,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h180/renders/180-5-640.webp"
+            },
+            {
+              "w": 1200,
+              "src": "/img/houses/h180/renders/180-5-1200.webp"
+            }
+          ]
+        },
+        {
+          "id": "180-6",
+          "source": "Объекты/180 кв.м/Рендеры/180_6.jpg",
+          "w": 1920,
+          "h": 1080,
+          "ratio": 0.5625,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h180/renders/180-6-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h180/renders/180-6-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h180/renders/180-6-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "180-7",
+          "source": "Объекты/180 кв.м/Рендеры/180_7.jpg",
+          "w": 1920,
+          "h": 1080,
+          "ratio": 0.5625,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h180/renders/180-7-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h180/renders/180-7-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h180/renders/180-7-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "180-8",
+          "source": "Объекты/180 кв.м/Рендеры/180_8.jpg",
+          "w": 1920,
+          "h": 1080,
+          "ratio": 0.5625,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h180/renders/180-8-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h180/renders/180-8-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h180/renders/180-8-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "180-9",
+          "source": "Объекты/180 кв.м/Рендеры/180_9.jpg",
+          "w": 1920,
+          "h": 1080,
+          "ratio": 0.5625,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h180/renders/180-9-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h180/renders/180-9-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h180/renders/180-9-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "180-10",
+          "source": "Объекты/180 кв.м/Рендеры/180_10.jpg",
+          "w": 1920,
+          "h": 1080,
+          "ratio": 0.5625,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h180/renders/180-10-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h180/renders/180-10-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h180/renders/180-10-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "180-11",
+          "source": "Объекты/180 кв.м/Рендеры/180_11.jpg",
+          "w": 1920,
+          "h": 1080,
+          "ratio": 0.5625,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h180/renders/180-11-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h180/renders/180-11-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h180/renders/180-11-1920.webp"
+            }
+          ]
+        },
+        {
+          "id": "180-12",
+          "source": "Объекты/180 кв.м/Рендеры/180_12.jpg",
+          "w": 1920,
+          "h": 1080,
+          "ratio": 0.5625,
+          "sizes": [
+            {
+              "w": 640,
+              "src": "/img/houses/h180/renders/180-12-640.webp"
+            },
+            {
+              "w": 1280,
+              "src": "/img/houses/h180/renders/180-12-1280.webp"
+            },
+            {
+              "w": 1920,
+              "src": "/img/houses/h180/renders/180-12-1920.webp"
+            }
+          ]
+        }
+      ],
+      "photos": [],
+      "plans": [
+        {
+          "id": "180-planirovka-2d-1",
+          "source": "Объекты/180 кв.м/Планировка/180 планировка 2д 1.jpg",
+          "w": 496,
+          "h": 643,
+          "ratio": 1.2964,
+          "sizes": [
+            {
+              "w": 496,
+              "src": "/img/houses/h180/plans/180-planirovka-2d-1-496.webp"
+            }
+          ]
+        },
+        {
+          "id": "180-planirovka-2d-2",
+          "source": "Объекты/180 кв.м/Планировка/180 планировка 2д 2.jpg",
+          "w": 764,
+          "h": 902,
+          "ratio": 1.1806,
+          "sizes": [
+            {
+              "w": 764,
+              "src": "/img/houses/h180/plans/180-planirovka-2d-2-764.webp"
+            }
+          ]
+        },
+        {
+          "id": "180-planirovka-png",
+          "source": "Объекты/180 кв.м/Планировка/180 планировка png.png",
+          "w": 1200,
+          "h": 896,
+          "ratio": 0.7467,
+          "sizes": [
+            {
+              "w": 800,
+              "src": "/img/houses/h180/plans/180-planirovka-png-800.webp"
+            },
+            {
+              "w": 1200,
+              "src": "/img/houses/h180/plans/180-planirovka-png-1200.webp"
+            }
+          ]
+        },
+        {
+          "id": "180-planirovka",
+          "source": "Объекты/180 кв.м/Планировка/180 планировка.png",
+          "w": 1200,
+          "h": 896,
+          "ratio": 0.7467,
+          "sizes": [
+            {
+              "w": 800,
+              "src": "/img/houses/h180/plans/180-planirovka-800.webp"
+            },
+            {
+              "w": 1200,
+              "src": "/img/houses/h180/plans/180-planirovka-1200.webp"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "village": {
+    "renders": [
+      {
+        "id": "banya-1",
+        "source": "Поселок/Рендеры/Баня_1.jpg",
+        "w": 2500,
+        "h": 1875,
+        "ratio": 0.75,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/renders/banya-1-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/renders/banya-1-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/renders/banya-1-1920.webp"
+          },
+          {
+            "w": 2400,
+            "src": "/img/village/renders/banya-1-2400.webp"
+          }
+        ]
+      },
+      {
+        "id": "basketbolnaya-ploschadka",
+        "source": "Поселок/Рендеры/баскетбольная площадка.jpg",
+        "w": 2500,
+        "h": 1395,
+        "ratio": 0.558,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/renders/basketbolnaya-ploschadka-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/renders/basketbolnaya-ploschadka-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/renders/basketbolnaya-ploschadka-1920.webp"
+          },
+          {
+            "w": 2400,
+            "src": "/img/village/renders/basketbolnaya-ploschadka-2400.webp"
+          }
+        ]
+      },
+      {
+        "id": "vezd-73",
+        "source": "Поселок/Рендеры/Въезд 73.jpg",
+        "w": 2500,
+        "h": 1406,
+        "ratio": 0.5624,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/renders/vezd-73-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/renders/vezd-73-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/renders/vezd-73-1920.webp"
+          },
+          {
+            "w": 2400,
+            "src": "/img/village/renders/vezd-73-2400.webp"
+          }
+        ]
+      },
+      {
+        "id": "vezd-vid-sverhu",
+        "source": "Поселок/Рендеры/Въезд-вид сверху.jpg",
+        "w": 2500,
+        "h": 1406,
+        "ratio": 0.5624,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/renders/vezd-vid-sverhu-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/renders/vezd-vid-sverhu-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/renders/vezd-vid-sverhu-1920.webp"
+          },
+          {
+            "w": 2400,
+            "src": "/img/village/renders/vezd-vid-sverhu-2400.webp"
+          }
+        ]
+      },
+      {
+        "id": "genplan-vid-sverhu",
+        "source": "Поселок/Рендеры/Генплан-вид сверху.jpg",
+        "w": 2500,
+        "h": 1406,
+        "ratio": 0.5624,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/renders/genplan-vid-sverhu-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/renders/genplan-vid-sverhu-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/renders/genplan-vid-sverhu-1920.webp"
+          },
+          {
+            "w": 2400,
+            "src": "/img/village/renders/genplan-vid-sverhu-2400.webp"
+          }
+        ]
+      },
+      {
+        "id": "doroga",
+        "source": "Поселок/Рендеры/Дорога.jpg",
+        "w": 2500,
+        "h": 1406,
+        "ratio": 0.5624,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/renders/doroga-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/renders/doroga-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/renders/doroga-1920.webp"
+          },
+          {
+            "w": 2400,
+            "src": "/img/village/renders/doroga-2400.webp"
+          }
+        ]
+      },
+      {
+        "id": "yoga",
+        "source": "Поселок/Рендеры/Йога.jpg",
+        "w": 2500,
+        "h": 1395,
+        "ratio": 0.558,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/renders/yoga-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/renders/yoga-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/renders/yoga-1920.webp"
+          },
+          {
+            "w": 2400,
+            "src": "/img/village/renders/yoga-2400.webp"
+          }
+        ]
+      },
+      {
+        "id": "klubnyy-dom-i-park-73",
+        "source": "Поселок/Рендеры/Клубный дом и парк 73.jpg",
+        "w": 2500,
+        "h": 1406,
+        "ratio": 0.5624,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/renders/klubnyy-dom-i-park-73-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/renders/klubnyy-dom-i-park-73-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/renders/klubnyy-dom-i-park-73-1920.webp"
+          },
+          {
+            "w": 2400,
+            "src": "/img/village/renders/klubnyy-dom-i-park-73-2400.webp"
+          }
+        ]
+      },
+      {
+        "id": "kort",
+        "source": "Поселок/Рендеры/Корт.jpg",
+        "w": 2500,
+        "h": 1395,
+        "ratio": 0.558,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/renders/kort-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/renders/kort-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/renders/kort-1920.webp"
+          },
+          {
+            "w": 2400,
+            "src": "/img/village/renders/kort-2400.webp"
+          }
+        ]
+      },
+      {
+        "id": "most-1",
+        "source": "Поселок/Рендеры/Мост 1 .jpg",
+        "w": 2500,
+        "h": 1406,
+        "ratio": 0.5624,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/renders/most-1-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/renders/most-1-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/renders/most-1-1920.webp"
+          },
+          {
+            "w": 2400,
+            "src": "/img/village/renders/most-1-2400.webp"
+          }
+        ]
+      },
+      {
+        "id": "most-2",
+        "source": "Поселок/Рендеры/Мост 2.jpg",
+        "w": 2500,
+        "h": 1406,
+        "ratio": 0.5624,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/renders/most-2-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/renders/most-2-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/renders/most-2-1920.webp"
+          },
+          {
+            "w": 2400,
+            "src": "/img/village/renders/most-2-2400.webp"
+          }
+        ]
+      },
+      {
+        "id": "ozero-vid-sverhu",
+        "source": "Поселок/Рендеры/Озеро-вид сверху.jpg",
+        "w": 2500,
+        "h": 1406,
+        "ratio": 0.5624,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/renders/ozero-vid-sverhu-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/renders/ozero-vid-sverhu-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/renders/ozero-vid-sverhu-1920.webp"
+          },
+          {
+            "w": 2400,
+            "src": "/img/village/renders/ozero-vid-sverhu-2400.webp"
+          }
+        ]
+      },
+      {
+        "id": "ozero",
+        "source": "Поселок/Рендеры/Озеро.jpg",
+        "w": 2500,
+        "h": 1395,
+        "ratio": 0.558,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/renders/ozero-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/renders/ozero-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/renders/ozero-1920.webp"
+          },
+          {
+            "w": 2400,
+            "src": "/img/village/renders/ozero-2400.webp"
+          }
+        ]
+      },
+      {
+        "id": "ploschadka-1",
+        "source": "Поселок/Рендеры/Площадка 1.jpg",
+        "w": 2500,
+        "h": 1406,
+        "ratio": 0.5624,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/renders/ploschadka-1-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/renders/ploschadka-1-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/renders/ploschadka-1-1920.webp"
+          },
+          {
+            "w": 2400,
+            "src": "/img/village/renders/ploschadka-1-2400.webp"
+          }
+        ]
+      },
+      {
+        "id": "ploschadka-2",
+        "source": "Поселок/Рендеры/Площадка 2.jpg",
+        "w": 2500,
+        "h": 1406,
+        "ratio": 0.5624,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/renders/ploschadka-2-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/renders/ploschadka-2-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/renders/ploschadka-2-1920.webp"
+          },
+          {
+            "w": 2400,
+            "src": "/img/village/renders/ploschadka-2-2400.webp"
+          }
+        ]
+      },
+      {
+        "id": "ploschadka-3",
+        "source": "Поселок/Рендеры/Площадка 3.jpg",
+        "w": 2500,
+        "h": 1406,
+        "ratio": 0.5624,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/renders/ploschadka-3-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/renders/ploschadka-3-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/renders/ploschadka-3-1920.webp"
+          },
+          {
+            "w": 2400,
+            "src": "/img/village/renders/ploschadka-3-2400.webp"
+          }
+        ]
+      },
+      {
+        "id": "poselok-vid-sverhu",
+        "source": "Поселок/Рендеры/Поселок-вид сверху.jpg",
+        "w": 2500,
+        "h": 1406,
+        "ratio": 0.5624,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/renders/poselok-vid-sverhu-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/renders/poselok-vid-sverhu-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/renders/poselok-vid-sverhu-1920.webp"
+          },
+          {
+            "w": 2400,
+            "src": "/img/village/renders/poselok-vid-sverhu-2400.webp"
+          }
+        ]
+      },
+      {
+        "id": "poselok-vid-sverhu2",
+        "source": "Поселок/Рендеры/Поселок-вид сверху2.jpg",
+        "w": 2500,
+        "h": 1406,
+        "ratio": 0.5624,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/renders/poselok-vid-sverhu2-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/renders/poselok-vid-sverhu2-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/renders/poselok-vid-sverhu2-1920.webp"
+          },
+          {
+            "w": 2400,
+            "src": "/img/village/renders/poselok-vid-sverhu2-2400.webp"
+          }
+        ]
+      },
+      {
+        "id": "sap-bording",
+        "source": "Поселок/Рендеры/Сап-бординг.jpg",
+        "w": 2500,
+        "h": 1395,
+        "ratio": 0.558,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/renders/sap-bording-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/renders/sap-bording-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/renders/sap-bording-1920.webp"
+          },
+          {
+            "w": 2400,
+            "src": "/img/village/renders/sap-bording-2400.webp"
+          }
+        ]
+      },
+      {
+        "id": "stsena",
+        "source": "Поселок/Рендеры/сцена.jpg",
+        "w": 2500,
+        "h": 1406,
+        "ratio": 0.5624,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/renders/stsena-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/renders/stsena-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/renders/stsena-1920.webp"
+          },
+          {
+            "w": 2400,
+            "src": "/img/village/renders/stsena-2400.webp"
+          }
+        ]
+      },
+      {
+        "id": "ulitsa",
+        "source": "Поселок/Рендеры/Улица.jpg",
+        "w": 2500,
+        "h": 1406,
+        "ratio": 0.5624,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/renders/ulitsa-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/renders/ulitsa-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/renders/ulitsa-1920.webp"
+          },
+          {
+            "w": 2400,
+            "src": "/img/village/renders/ulitsa-2400.webp"
+          }
+        ]
+      },
+      {
+        "id": "ulitsa2",
+        "source": "Поселок/Рендеры/Улица2.jpg",
+        "w": 2500,
+        "h": 1406,
+        "ratio": 0.5624,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/renders/ulitsa2-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/renders/ulitsa2-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/renders/ulitsa2-1920.webp"
+          },
+          {
+            "w": 2400,
+            "src": "/img/village/renders/ulitsa2-2400.webp"
+          }
+        ]
+      },
+      {
+        "id": "ulitsa3",
+        "source": "Поселок/Рендеры/Улица3.jpg",
+        "w": 2500,
+        "h": 1406,
+        "ratio": 0.5624,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/renders/ulitsa3-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/renders/ulitsa3-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/renders/ulitsa3-1920.webp"
+          },
+          {
+            "w": 2400,
+            "src": "/img/village/renders/ulitsa3-2400.webp"
+          }
+        ]
+      },
+      {
+        "id": "gemini-generated-image-s0woq9s0woq9s0wo",
+        "source": "Поселок/Рендеры/Gemini_Generated_Image_s0woq9s0woq9s0wo.jpg",
+        "w": 2500,
+        "h": 1395,
+        "ratio": 0.558,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/renders/gemini-generated-image-s0woq9s0woq9s0wo-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/renders/gemini-generated-image-s0woq9s0woq9s0wo-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/renders/gemini-generated-image-s0woq9s0woq9s0wo-1920.webp"
+          },
+          {
+            "w": 2400,
+            "src": "/img/village/renders/gemini-generated-image-s0woq9s0woq9s0wo-2400.webp"
+          }
+        ]
+      }
+    ],
+    "leto": [
+      {
+        "id": "7",
+        "source": "Поселок/Фотографии/Лето/7.jpg",
+        "w": 1920,
+        "h": 1434,
+        "ratio": 0.7469,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/leto/7-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/leto/7-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/leto/7-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "8",
+        "source": "Поселок/Фотографии/Лето/8.jpg",
+        "w": 1920,
+        "h": 1434,
+        "ratio": 0.7469,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/leto/8-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/leto/8-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/leto/8-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-4",
+        "source": "Поселок/Фотографии/Лето/А-Первый (4).jpg",
+        "w": 1920,
+        "h": 1440,
+        "ratio": 0.75,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/leto/a-pervyy-4-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/leto/a-pervyy-4-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/leto/a-pervyy-4-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-8",
+        "source": "Поселок/Фотографии/Лето/А-Первый (8).jpg",
+        "w": 1920,
+        "h": 1440,
+        "ratio": 0.75,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/leto/a-pervyy-8-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/leto/a-pervyy-8-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/leto/a-pervyy-8-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-13",
+        "source": "Поселок/Фотографии/Лето/А-Первый (13).jpg",
+        "w": 1920,
+        "h": 1440,
+        "ratio": 0.75,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/leto/a-pervyy-13-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/leto/a-pervyy-13-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/leto/a-pervyy-13-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-32",
+        "source": "Поселок/Фотографии/Лето/А-Первый (32).jpg",
+        "w": 1920,
+        "h": 1440,
+        "ratio": 0.75,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/leto/a-pervyy-32-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/leto/a-pervyy-32-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/leto/a-pervyy-32-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-40",
+        "source": "Поселок/Фотографии/Лето/А-Первый (40).jpg",
+        "w": 1920,
+        "h": 1440,
+        "ratio": 0.75,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/leto/a-pervyy-40-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/leto/a-pervyy-40-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/leto/a-pervyy-40-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-44",
+        "source": "Поселок/Фотографии/Лето/А-Первый (44).jpg",
+        "w": 1920,
+        "h": 1440,
+        "ratio": 0.75,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/leto/a-pervyy-44-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/leto/a-pervyy-44-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/leto/a-pervyy-44-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-poselok-1-1",
+        "source": "Поселок/Фотографии/Лето/А-Первый Поселок (1) (1).jpg",
+        "w": 1920,
+        "h": 1440,
+        "ratio": 0.75,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/leto/a-pervyy-poselok-1-1-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/leto/a-pervyy-poselok-1-1-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/leto/a-pervyy-poselok-1-1-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "vyezd",
+        "source": "Поселок/Фотографии/Лето/Выезд.jpg",
+        "w": 1920,
+        "h": 1434,
+        "ratio": 0.7469,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/leto/vyezd-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/leto/vyezd-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/leto/vyezd-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "poselok-2",
+        "source": "Поселок/Фотографии/Лето/поселок 2.jpg",
+        "w": 1920,
+        "h": 1536,
+        "ratio": 0.8,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/leto/poselok-2-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/leto/poselok-2-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/leto/poselok-2-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "poselok",
+        "source": "Поселок/Фотографии/Лето/поселок.jpg",
+        "w": 1920,
+        "h": 1434,
+        "ratio": 0.7469,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/leto/poselok-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/leto/poselok-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/leto/poselok-1920.webp"
+          }
+        ]
+      }
+    ],
+    "zima": [
+      {
+        "id": "a-perviy-001-compressed",
+        "source": "Поселок/Фотографии/Зима/a-perviy_001-compressed.jpg",
+        "w": 1920,
+        "h": 1280,
+        "ratio": 0.6667,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/zima/a-perviy-001-compressed-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/zima/a-perviy-001-compressed-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/zima/a-perviy-001-compressed-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-perviy-002-compressed",
+        "source": "Поселок/Фотографии/Зима/a-perviy_002-compressed.jpg",
+        "w": 1920,
+        "h": 1280,
+        "ratio": 0.6667,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/zima/a-perviy-002-compressed-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/zima/a-perviy-002-compressed-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/zima/a-perviy-002-compressed-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-perviy-003-compressed",
+        "source": "Поселок/Фотографии/Зима/a-perviy_003-compressed.jpg",
+        "w": 1920,
+        "h": 2880,
+        "ratio": 1.5,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/zima/a-perviy-003-compressed-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/zima/a-perviy-003-compressed-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/zima/a-perviy-003-compressed-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-perviy-004-compressed",
+        "source": "Поселок/Фотографии/Зима/a-perviy_004-compressed.jpg",
+        "w": 1920,
+        "h": 1280,
+        "ratio": 0.6667,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/zima/a-perviy-004-compressed-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/zima/a-perviy-004-compressed-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/zima/a-perviy-004-compressed-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-perviy-005-compressed",
+        "source": "Поселок/Фотографии/Зима/a-perviy_005-compressed.jpg",
+        "w": 1920,
+        "h": 1280,
+        "ratio": 0.6667,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/zima/a-perviy-005-compressed-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/zima/a-perviy-005-compressed-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/zima/a-perviy-005-compressed-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-perviy-006-compressed",
+        "source": "Поселок/Фотографии/Зима/a-perviy_006-compressed.jpg",
+        "w": 1920,
+        "h": 1280,
+        "ratio": 0.6667,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/zima/a-perviy-006-compressed-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/zima/a-perviy-006-compressed-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/zima/a-perviy-006-compressed-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-perviy-007-compressed",
+        "source": "Поселок/Фотографии/Зима/a-perviy_007-compressed.jpg",
+        "w": 1920,
+        "h": 2880,
+        "ratio": 1.5,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/zima/a-perviy-007-compressed-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/zima/a-perviy-007-compressed-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/zima/a-perviy-007-compressed-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-perviy-008-compressed",
+        "source": "Поселок/Фотографии/Зима/a-perviy_008-compressed.jpg",
+        "w": 1920,
+        "h": 1280,
+        "ratio": 0.6667,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/zima/a-perviy-008-compressed-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/zima/a-perviy-008-compressed-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/zima/a-perviy-008-compressed-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-perviy-009-compressed",
+        "source": "Поселок/Фотографии/Зима/a-perviy_009-compressed.jpg",
+        "w": 1920,
+        "h": 1280,
+        "ratio": 0.6667,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/zima/a-perviy-009-compressed-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/zima/a-perviy-009-compressed-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/zima/a-perviy-009-compressed-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-perviy-010-compressed",
+        "source": "Поселок/Фотографии/Зима/a-perviy_010-compressed.jpg",
+        "w": 1920,
+        "h": 1280,
+        "ratio": 0.6667,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/zima/a-perviy-010-compressed-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/zima/a-perviy-010-compressed-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/zima/a-perviy-010-compressed-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-perviy-011-compressed",
+        "source": "Поселок/Фотографии/Зима/a-perviy_011-compressed.jpg",
+        "w": 1920,
+        "h": 1280,
+        "ratio": 0.6667,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/zima/a-perviy-011-compressed-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/zima/a-perviy-011-compressed-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/zima/a-perviy-011-compressed-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-perviy-012-compressed",
+        "source": "Поселок/Фотографии/Зима/a-perviy_012-compressed.jpg",
+        "w": 1920,
+        "h": 1280,
+        "ratio": 0.6667,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/zima/a-perviy-012-compressed-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/zima/a-perviy-012-compressed-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/zima/a-perviy-012-compressed-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-perviy-013-compressed",
+        "source": "Поселок/Фотографии/Зима/a-perviy_013-compressed.jpg",
+        "w": 1920,
+        "h": 1280,
+        "ratio": 0.6667,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/zima/a-perviy-013-compressed-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/zima/a-perviy-013-compressed-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/zima/a-perviy-013-compressed-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-perviy-014-compressed",
+        "source": "Поселок/Фотографии/Зима/a-perviy_014-compressed.jpg",
+        "w": 1920,
+        "h": 1280,
+        "ratio": 0.6667,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/zima/a-perviy-014-compressed-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/zima/a-perviy-014-compressed-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/zima/a-perviy-014-compressed-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-perviy-015-compressed",
+        "source": "Поселок/Фотографии/Зима/a-perviy_015-compressed.jpg",
+        "w": 1920,
+        "h": 2880,
+        "ratio": 1.5,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/zima/a-perviy-015-compressed-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/zima/a-perviy-015-compressed-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/zima/a-perviy-015-compressed-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-perviy-016-compressed",
+        "source": "Поселок/Фотографии/Зима/a-perviy_016-compressed.jpg",
+        "w": 1920,
+        "h": 1280,
+        "ratio": 0.6667,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/zima/a-perviy-016-compressed-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/zima/a-perviy-016-compressed-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/zima/a-perviy-016-compressed-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-perviy-017-compressed",
+        "source": "Поселок/Фотографии/Зима/a-perviy_017-compressed.jpg",
+        "w": 1920,
+        "h": 2880,
+        "ratio": 1.5,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/zima/a-perviy-017-compressed-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/zima/a-perviy-017-compressed-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/zima/a-perviy-017-compressed-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-perviy-018-compressed",
+        "source": "Поселок/Фотографии/Зима/a-perviy_018-compressed.jpg",
+        "w": 1920,
+        "h": 1280,
+        "ratio": 0.6667,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/zima/a-perviy-018-compressed-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/zima/a-perviy-018-compressed-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/zima/a-perviy-018-compressed-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-perviy-019-compressed",
+        "source": "Поселок/Фотографии/Зима/a-perviy_019-compressed.jpg",
+        "w": 1920,
+        "h": 1280,
+        "ratio": 0.6667,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/zima/a-perviy-019-compressed-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/zima/a-perviy-019-compressed-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/zima/a-perviy-019-compressed-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-perviy-020-compressed",
+        "source": "Поселок/Фотографии/Зима/a-perviy_020-compressed.jpg",
+        "w": 1920,
+        "h": 1280,
+        "ratio": 0.6667,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/zima/a-perviy-020-compressed-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/zima/a-perviy-020-compressed-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/zima/a-perviy-020-compressed-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-perviy-021-compressed",
+        "source": "Поселок/Фотографии/Зима/a-perviy_021-compressed.jpg",
+        "w": 1920,
+        "h": 1280,
+        "ratio": 0.6667,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/zima/a-perviy-021-compressed-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/zima/a-perviy-021-compressed-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/zima/a-perviy-021-compressed-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-perviy-022-compressed",
+        "source": "Поселок/Фотографии/Зима/a-perviy_022-compressed.jpg",
+        "w": 1920,
+        "h": 2880,
+        "ratio": 1.5,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/zima/a-perviy-022-compressed-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/zima/a-perviy-022-compressed-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/zima/a-perviy-022-compressed-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-perviy-023-compressed",
+        "source": "Поселок/Фотографии/Зима/a-perviy_023-compressed.jpg",
+        "w": 1920,
+        "h": 2880,
+        "ratio": 1.5,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/zima/a-perviy-023-compressed-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/zima/a-perviy-023-compressed-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/zima/a-perviy-023-compressed-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-perviy-024-compressed",
+        "source": "Поселок/Фотографии/Зима/a-perviy_024-compressed.jpg",
+        "w": 1920,
+        "h": 2880,
+        "ratio": 1.5,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/zima/a-perviy-024-compressed-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/zima/a-perviy-024-compressed-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/zima/a-perviy-024-compressed-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-perviy-025-compressed",
+        "source": "Поселок/Фотографии/Зима/a-perviy_025-compressed.jpg",
+        "w": 1920,
+        "h": 1280,
+        "ratio": 0.6667,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/zima/a-perviy-025-compressed-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/zima/a-perviy-025-compressed-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/zima/a-perviy-025-compressed-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-perviy-026-compressed",
+        "source": "Поселок/Фотографии/Зима/a-perviy_026-compressed.jpg",
+        "w": 1920,
+        "h": 1280,
+        "ratio": 0.6667,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/village/zima/a-perviy-026-compressed-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/village/zima/a-perviy-026-compressed-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/village/zima/a-perviy-026-compressed-1920.webp"
+          }
+        ]
+      }
+    ]
+  },
+  "interiors": {
+    "renders": [
+      {
+        "id": "180-kv-m-vtoroy-svet",
+        "source": "Отделки/Рендеры/180 кв.м. второй свет.jpg",
+        "w": 1920,
+        "h": 1434,
+        "ratio": 0.7469,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/renders/180-kv-m-vtoroy-svet-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/renders/180-kv-m-vtoroy-svet-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/renders/180-kv-m-vtoroy-svet-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-1",
+        "source": "Отделки/Рендеры/А-Первый интерьер (1).jpg",
+        "w": 1920,
+        "h": 1434,
+        "ratio": 0.7469,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/renders/a-pervyy-interer-1-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/renders/a-pervyy-interer-1-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/renders/a-pervyy-interer-1-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-2",
+        "source": "Отделки/Рендеры/А-Первый интерьер (2).jpg",
+        "w": 1920,
+        "h": 1434,
+        "ratio": 0.7469,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/renders/a-pervyy-interer-2-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/renders/a-pervyy-interer-2-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/renders/a-pervyy-interer-2-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-3",
+        "source": "Отделки/Рендеры/А-Первый интерьер (3).jpg",
+        "w": 1920,
+        "h": 1434,
+        "ratio": 0.7469,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/renders/a-pervyy-interer-3-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/renders/a-pervyy-interer-3-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/renders/a-pervyy-interer-3-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-4",
+        "source": "Отделки/Рендеры/А-Первый интерьер (4).jpg",
+        "w": 1920,
+        "h": 1434,
+        "ratio": 0.7469,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/renders/a-pervyy-interer-4-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/renders/a-pervyy-interer-4-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/renders/a-pervyy-interer-4-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-5",
+        "source": "Отделки/Рендеры/А-Первый интерьер (5).jpg",
+        "w": 1920,
+        "h": 1434,
+        "ratio": 0.7469,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/renders/a-pervyy-interer-5-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/renders/a-pervyy-interer-5-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/renders/a-pervyy-interer-5-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-6",
+        "source": "Отделки/Рендеры/А-Первый интерьер (6).jpg",
+        "w": 1920,
+        "h": 1434,
+        "ratio": 0.7469,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/renders/a-pervyy-interer-6-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/renders/a-pervyy-interer-6-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/renders/a-pervyy-interer-6-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-7",
+        "source": "Отделки/Рендеры/А-Первый интерьер (7).jpg",
+        "w": 1920,
+        "h": 1434,
+        "ratio": 0.7469,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/renders/a-pervyy-interer-7-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/renders/a-pervyy-interer-7-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/renders/a-pervyy-interer-7-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-8",
+        "source": "Отделки/Рендеры/А-Первый интерьер (8).jpg",
+        "w": 1920,
+        "h": 1434,
+        "ratio": 0.7469,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/renders/a-pervyy-interer-8-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/renders/a-pervyy-interer-8-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/renders/a-pervyy-interer-8-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-9",
+        "source": "Отделки/Рендеры/А-Первый интерьер (9).jpg",
+        "w": 1920,
+        "h": 1434,
+        "ratio": 0.7469,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/renders/a-pervyy-interer-9-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/renders/a-pervyy-interer-9-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/renders/a-pervyy-interer-9-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-10",
+        "source": "Отделки/Рендеры/А-Первый интерьер (10).jpg",
+        "w": 1920,
+        "h": 1434,
+        "ratio": 0.7469,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/renders/a-pervyy-interer-10-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/renders/a-pervyy-interer-10-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/renders/a-pervyy-interer-10-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-11",
+        "source": "Отделки/Рендеры/А-Первый интерьер (11).jpg",
+        "w": 1920,
+        "h": 1434,
+        "ratio": 0.7469,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/renders/a-pervyy-interer-11-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/renders/a-pervyy-interer-11-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/renders/a-pervyy-interer-11-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-12",
+        "source": "Отделки/Рендеры/А-Первый интерьер (12).jpg",
+        "w": 1920,
+        "h": 1434,
+        "ratio": 0.7469,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/renders/a-pervyy-interer-12-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/renders/a-pervyy-interer-12-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/renders/a-pervyy-interer-12-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-13",
+        "source": "Отделки/Рендеры/А-Первый интерьер (13).jpg",
+        "w": 1920,
+        "h": 1434,
+        "ratio": 0.7469,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/renders/a-pervyy-interer-13-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/renders/a-pervyy-interer-13-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/renders/a-pervyy-interer-13-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-14",
+        "source": "Отделки/Рендеры/А-Первый интерьер (14).jpg",
+        "w": 1920,
+        "h": 1434,
+        "ratio": 0.7469,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/renders/a-pervyy-interer-14-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/renders/a-pervyy-interer-14-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/renders/a-pervyy-interer-14-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-15",
+        "source": "Отделки/Рендеры/А-Первый интерьер (15).jpg",
+        "w": 1920,
+        "h": 1434,
+        "ratio": 0.7469,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/renders/a-pervyy-interer-15-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/renders/a-pervyy-interer-15-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/renders/a-pervyy-interer-15-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-16",
+        "source": "Отделки/Рендеры/А-Первый интерьер (16).jpg",
+        "w": 1920,
+        "h": 1434,
+        "ratio": 0.7469,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/renders/a-pervyy-interer-16-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/renders/a-pervyy-interer-16-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/renders/a-pervyy-interer-16-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-17",
+        "source": "Отделки/Рендеры/А-Первый интерьер (17).jpg",
+        "w": 1920,
+        "h": 1434,
+        "ratio": 0.7469,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/renders/a-pervyy-interer-17-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/renders/a-pervyy-interer-17-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/renders/a-pervyy-interer-17-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-18",
+        "source": "Отделки/Рендеры/А-Первый интерьер (18).jpg",
+        "w": 1920,
+        "h": 1434,
+        "ratio": 0.7469,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/renders/a-pervyy-interer-18-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/renders/a-pervyy-interer-18-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/renders/a-pervyy-interer-18-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-19",
+        "source": "Отделки/Рендеры/А-Первый интерьер (19).jpg",
+        "w": 1920,
+        "h": 1434,
+        "ratio": 0.7469,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/renders/a-pervyy-interer-19-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/renders/a-pervyy-interer-19-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/renders/a-pervyy-interer-19-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-20",
+        "source": "Отделки/Рендеры/А-Первый интерьер (20).jpg",
+        "w": 1920,
+        "h": 1434,
+        "ratio": 0.7469,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/renders/a-pervyy-interer-20-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/renders/a-pervyy-interer-20-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/renders/a-pervyy-interer-20-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-21",
+        "source": "Отделки/Рендеры/А-Первый интерьер (21).jpg",
+        "w": 1920,
+        "h": 1434,
+        "ratio": 0.7469,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/renders/a-pervyy-interer-21-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/renders/a-pervyy-interer-21-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/renders/a-pervyy-interer-21-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-22",
+        "source": "Отделки/Рендеры/А-Первый интерьер (22).jpg",
+        "w": 1920,
+        "h": 1434,
+        "ratio": 0.7469,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/renders/a-pervyy-interer-22-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/renders/a-pervyy-interer-22-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/renders/a-pervyy-interer-22-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-23",
+        "source": "Отделки/Рендеры/А-Первый интерьер (23).jpg",
+        "w": 1920,
+        "h": 1434,
+        "ratio": 0.7469,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/renders/a-pervyy-interer-23-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/renders/a-pervyy-interer-23-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/renders/a-pervyy-interer-23-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-25",
+        "source": "Отделки/Рендеры/А-Первый интерьер (25).jpg",
+        "w": 1920,
+        "h": 1434,
+        "ratio": 0.7469,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/renders/a-pervyy-interer-25-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/renders/a-pervyy-interer-25-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/renders/a-pervyy-interer-25-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-28",
+        "source": "Отделки/Рендеры/А-Первый интерьер (28).jpg",
+        "w": 1920,
+        "h": 1288,
+        "ratio": 0.6708,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/renders/a-pervyy-interer-28-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/renders/a-pervyy-interer-28-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/renders/a-pervyy-interer-28-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-29",
+        "source": "Отделки/Рендеры/А-Первый интерьер (29).jpg",
+        "w": 1920,
+        "h": 1080,
+        "ratio": 0.5625,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/renders/a-pervyy-interer-29-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/renders/a-pervyy-interer-29-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/renders/a-pervyy-interer-29-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-30",
+        "source": "Отделки/Рендеры/А-Первый интерьер (30).jpg",
+        "w": 1920,
+        "h": 1434,
+        "ratio": 0.7469,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/renders/a-pervyy-interer-30-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/renders/a-pervyy-interer-30-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/renders/a-pervyy-interer-30-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "vannaya",
+        "source": "Отделки/Рендеры/Ванная.jpg",
+        "w": 1920,
+        "h": 1434,
+        "ratio": 0.7469,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/renders/vannaya-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/renders/vannaya-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/renders/vannaya-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "detskaya-2-etazh",
+        "source": "Отделки/Рендеры/Детская 2 этаж.jpg",
+        "w": 1920,
+        "h": 1434,
+        "ratio": 0.7469,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/renders/detskaya-2-etazh-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/renders/detskaya-2-etazh-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/renders/detskaya-2-etazh-1920.webp"
+          }
+        ]
+      }
+    ],
+    "photos": [
+      {
+        "id": "4",
+        "source": "Отделки/Фотографии/4.jpg",
+        "w": 1920,
+        "h": 1440,
+        "ratio": 0.75,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/photos/4-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/photos/4-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/photos/4-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "9",
+        "source": "Отделки/Фотографии/9.jpg",
+        "w": 1920,
+        "h": 1411,
+        "ratio": 0.7349,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/photos/9-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/photos/9-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/photos/9-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-1",
+        "source": "Отделки/Фотографии/А-Первый интерьер (1).jpg",
+        "w": 1920,
+        "h": 2560,
+        "ratio": 1.3333,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/photos/a-pervyy-interer-1-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/photos/a-pervyy-interer-1-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/photos/a-pervyy-interer-1-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-2",
+        "source": "Отделки/Фотографии/А-Первый интерьер (2).jpg",
+        "w": 1920,
+        "h": 1427,
+        "ratio": 0.7432,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/photos/a-pervyy-interer-2-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/photos/a-pervyy-interer-2-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/photos/a-pervyy-interer-2-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-3",
+        "source": "Отделки/Фотографии/А-Первый интерьер (3).jpg",
+        "w": 1920,
+        "h": 2613,
+        "ratio": 1.3609,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/photos/a-pervyy-interer-3-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/photos/a-pervyy-interer-3-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/photos/a-pervyy-interer-3-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-4",
+        "source": "Отделки/Фотографии/А-Первый интерьер (4).jpg",
+        "w": 1920,
+        "h": 2581,
+        "ratio": 1.3443,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/photos/a-pervyy-interer-4-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/photos/a-pervyy-interer-4-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/photos/a-pervyy-interer-4-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-5",
+        "source": "Отделки/Фотографии/А-Первый интерьер (5).jpg",
+        "w": 1920,
+        "h": 2560,
+        "ratio": 1.3333,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/photos/a-pervyy-interer-5-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/photos/a-pervyy-interer-5-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/photos/a-pervyy-interer-5-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-6",
+        "source": "Отделки/Фотографии/А-Первый интерьер (6).jpg",
+        "w": 1920,
+        "h": 2560,
+        "ratio": 1.3333,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/photos/a-pervyy-interer-6-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/photos/a-pervyy-interer-6-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/photos/a-pervyy-interer-6-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-7",
+        "source": "Отделки/Фотографии/А-Первый интерьер (7).jpg",
+        "w": 1920,
+        "h": 1440,
+        "ratio": 0.75,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/photos/a-pervyy-interer-7-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/photos/a-pervyy-interer-7-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/photos/a-pervyy-interer-7-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-8",
+        "source": "Отделки/Фотографии/А-Первый интерьер (8).jpg",
+        "w": 1920,
+        "h": 1440,
+        "ratio": 0.75,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/photos/a-pervyy-interer-8-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/photos/a-pervyy-interer-8-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/photos/a-pervyy-interer-8-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-9",
+        "source": "Отделки/Фотографии/А-Первый интерьер (9).jpg",
+        "w": 1920,
+        "h": 1411,
+        "ratio": 0.7349,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/photos/a-pervyy-interer-9-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/photos/a-pervyy-interer-9-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/photos/a-pervyy-interer-9-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-10",
+        "source": "Отделки/Фотографии/А-Первый интерьер (10).jpg",
+        "w": 1920,
+        "h": 1411,
+        "ratio": 0.7349,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/photos/a-pervyy-interer-10-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/photos/a-pervyy-interer-10-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/photos/a-pervyy-interer-10-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-11",
+        "source": "Отделки/Фотографии/А-Первый интерьер (11).jpg",
+        "w": 1920,
+        "h": 1440,
+        "ratio": 0.75,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/photos/a-pervyy-interer-11-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/photos/a-pervyy-interer-11-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/photos/a-pervyy-interer-11-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-12",
+        "source": "Отделки/Фотографии/А-Первый интерьер (12).jpg",
+        "w": 1920,
+        "h": 1440,
+        "ratio": 0.75,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/photos/a-pervyy-interer-12-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/photos/a-pervyy-interer-12-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/photos/a-pervyy-interer-12-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-13",
+        "source": "Отделки/Фотографии/А-Первый интерьер (13).jpg",
+        "w": 1920,
+        "h": 1440,
+        "ratio": 0.75,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/photos/a-pervyy-interer-13-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/photos/a-pervyy-interer-13-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/photos/a-pervyy-interer-13-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-14",
+        "source": "Отделки/Фотографии/А-Первый интерьер (14).jpg",
+        "w": 1920,
+        "h": 2560,
+        "ratio": 1.3333,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/photos/a-pervyy-interer-14-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/photos/a-pervyy-interer-14-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/photos/a-pervyy-interer-14-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-15",
+        "source": "Отделки/Фотографии/А-Первый интерьер (15).jpg",
+        "w": 1920,
+        "h": 2560,
+        "ratio": 1.3333,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/photos/a-pervyy-interer-15-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/photos/a-pervyy-interer-15-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/photos/a-pervyy-interer-15-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-16",
+        "source": "Отделки/Фотографии/А-Первый интерьер (16).jpg",
+        "w": 1920,
+        "h": 1440,
+        "ratio": 0.75,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/photos/a-pervyy-interer-16-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/photos/a-pervyy-interer-16-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/photos/a-pervyy-interer-16-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-17",
+        "source": "Отделки/Фотографии/А-Первый интерьер (17).jpg",
+        "w": 1920,
+        "h": 1436,
+        "ratio": 0.7479,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/photos/a-pervyy-interer-17-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/photos/a-pervyy-interer-17-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/photos/a-pervyy-interer-17-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-18",
+        "source": "Отделки/Фотографии/А-Первый интерьер (18).jpg",
+        "w": 1920,
+        "h": 1440,
+        "ratio": 0.75,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/photos/a-pervyy-interer-18-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/photos/a-pervyy-interer-18-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/photos/a-pervyy-interer-18-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-19",
+        "source": "Отделки/Фотографии/А-Первый интерьер (19).jpg",
+        "w": 1920,
+        "h": 1411,
+        "ratio": 0.7349,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/photos/a-pervyy-interer-19-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/photos/a-pervyy-interer-19-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/photos/a-pervyy-interer-19-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-20",
+        "source": "Отделки/Фотографии/А-Первый интерьер (20).jpg",
+        "w": 1920,
+        "h": 1436,
+        "ratio": 0.7479,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/photos/a-pervyy-interer-20-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/photos/a-pervyy-interer-20-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/photos/a-pervyy-interer-20-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-21",
+        "source": "Отделки/Фотографии/А-Первый интерьер (21).jpg",
+        "w": 1920,
+        "h": 1436,
+        "ratio": 0.7479,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/photos/a-pervyy-interer-21-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/photos/a-pervyy-interer-21-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/photos/a-pervyy-interer-21-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-22",
+        "source": "Отделки/Фотографии/А-Первый интерьер (22).jpg",
+        "w": 1920,
+        "h": 2583,
+        "ratio": 1.3453,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/photos/a-pervyy-interer-22-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/photos/a-pervyy-interer-22-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/photos/a-pervyy-interer-22-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-23",
+        "source": "Отделки/Фотографии/А-Первый интерьер (23).jpg",
+        "w": 1920,
+        "h": 2563,
+        "ratio": 1.3349,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/photos/a-pervyy-interer-23-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/photos/a-pervyy-interer-23-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/photos/a-pervyy-interer-23-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-24",
+        "source": "Отделки/Фотографии/А-Первый интерьер (24).jpg",
+        "w": 1920,
+        "h": 2560,
+        "ratio": 1.3333,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/photos/a-pervyy-interer-24-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/photos/a-pervyy-interer-24-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/photos/a-pervyy-interer-24-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-25",
+        "source": "Отделки/Фотографии/А-Первый интерьер (25).jpg",
+        "w": 1920,
+        "h": 2583,
+        "ratio": 1.3453,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/photos/a-pervyy-interer-25-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/photos/a-pervyy-interer-25-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/photos/a-pervyy-interer-25-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-26",
+        "source": "Отделки/Фотографии/А-Первый интерьер (26).jpg",
+        "w": 1920,
+        "h": 2567,
+        "ratio": 1.337,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/photos/a-pervyy-interer-26-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/photos/a-pervyy-interer-26-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/photos/a-pervyy-interer-26-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-27",
+        "source": "Отделки/Фотографии/А-Первый интерьер (27).jpg",
+        "w": 1920,
+        "h": 1438,
+        "ratio": 0.749,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/photos/a-pervyy-interer-27-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/photos/a-pervyy-interer-27-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/photos/a-pervyy-interer-27-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-28",
+        "source": "Отделки/Фотографии/А-Первый интерьер (28).jpg",
+        "w": 1920,
+        "h": 1440,
+        "ratio": 0.75,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/photos/a-pervyy-interer-28-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/photos/a-pervyy-interer-28-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/photos/a-pervyy-interer-28-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-29",
+        "source": "Отделки/Фотографии/А-Первый интерьер (29).jpg",
+        "w": 1920,
+        "h": 1428,
+        "ratio": 0.7438,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/photos/a-pervyy-interer-29-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/photos/a-pervyy-interer-29-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/photos/a-pervyy-interer-29-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-30",
+        "source": "Отделки/Фотографии/А-Первый интерьер (30).jpg",
+        "w": 1920,
+        "h": 1411,
+        "ratio": 0.7349,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/photos/a-pervyy-interer-30-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/photos/a-pervyy-interer-30-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/photos/a-pervyy-interer-30-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-31",
+        "source": "Отделки/Фотографии/А-Первый интерьер (31).jpg",
+        "w": 1920,
+        "h": 1440,
+        "ratio": 0.75,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/photos/a-pervyy-interer-31-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/photos/a-pervyy-interer-31-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/photos/a-pervyy-interer-31-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-32",
+        "source": "Отделки/Фотографии/А-Первый интерьер (32).jpg",
+        "w": 1920,
+        "h": 1440,
+        "ratio": 0.75,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/photos/a-pervyy-interer-32-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/photos/a-pervyy-interer-32-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/photos/a-pervyy-interer-32-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-33",
+        "source": "Отделки/Фотографии/А-Первый интерьер (33).jpg",
+        "w": 1920,
+        "h": 1440,
+        "ratio": 0.75,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/photos/a-pervyy-interer-33-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/photos/a-pervyy-interer-33-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/photos/a-pervyy-interer-33-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-34",
+        "source": "Отделки/Фотографии/А-Первый интерьер (34).jpg",
+        "w": 1920,
+        "h": 1440,
+        "ratio": 0.75,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/photos/a-pervyy-interer-34-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/photos/a-pervyy-interer-34-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/photos/a-pervyy-interer-34-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-pervyy-interer-35",
+        "source": "Отделки/Фотографии/А-Первый интерьер (35).jpg",
+        "w": 1920,
+        "h": 1411,
+        "ratio": 0.7349,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/photos/a-pervyy-interer-35-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/photos/a-pervyy-interer-35-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/photos/a-pervyy-interer-35-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-perviy-031-compressed",
+        "source": "Отделки/Фотографии/a-perviy_031-compressed.jpg",
+        "w": 1920,
+        "h": 1280,
+        "ratio": 0.6667,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/photos/a-perviy-031-compressed-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/photos/a-perviy-031-compressed-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/photos/a-perviy-031-compressed-1920.webp"
+          }
+        ]
+      },
+      {
+        "id": "a-perviy-032-compressed",
+        "source": "Отделки/Фотографии/a-perviy_032-compressed.jpg",
+        "w": 1920,
+        "h": 2880,
+        "ratio": 1.5,
+        "sizes": [
+          {
+            "w": 640,
+            "src": "/img/interiors/photos/a-perviy-032-compressed-640.webp"
+          },
+          {
+            "w": 1280,
+            "src": "/img/interiors/photos/a-perviy-032-compressed-1280.webp"
+          },
+          {
+            "w": 1920,
+            "src": "/img/interiors/photos/a-perviy-032-compressed-1920.webp"
+          }
+        ]
+      }
+    ]
+  },
+  "misc": {
+    "genplan": {
+      "w": 2500,
+      "h": 1406,
+      "ratio": 0.5624,
+      "sizes": [
+        {
+          "w": 1280,
+          "src": "/img/misc/genplan-2026-12-01-1280.webp"
+        },
+        {
+          "w": 2500,
+          "src": "/img/misc/genplan-2026-12-01-2500.webp"
+        }
+      ]
+    },
+    "brand": {
+      "w": 1264,
+      "h": 437,
+      "ratio": 0.3457,
+      "sizes": [
+        {
+          "w": 1264,
+          "src": "/img/misc/brand-moodboard-1264.webp"
+        }
+      ]
+    }
+  }
+}
