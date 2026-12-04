@@ -1,0 +1,167 @@
+/* Design tokens and foundations for A-Perviy landing pages.
+ * Quiet luxury aesthetic: nature, space, gold accent, AA contrast.
+ */
+
+/* === Fonts === */
+@font-face {
+  font-family: 'Grtsk Tera';
+  src: url('/fonts/grtsk-tera-light.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Grtsk Tera';
+  src: url('/fonts/grtsk-tera-regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Grtsk Tera';
+  src: url('/fonts/grtsk-tera-medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Grtsk Tera';
+  src: url('/fonts/grtsk-tera-semibold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Vela Sans';
+  src: url('/fonts/vela-sans-gx.woff2') format('woff2');
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* === Brand colors === */
+  --color-sand: #D4B6A1;        /* Песочный, натуральный */
+  --color-sand-light: #E8E3DE;  /* Светлый бежевый, поверхности */
+  --color-olive: #878F68;       /* Оливковый, природа */
+  --color-forest: #374543;      /* Темный зелено-серый, сосны */
+  
+  --color-bg: #F4F1EC;          /* Основной фон */
+  --color-text: #1E2927;        /* Основной текст */
+  --color-text-muted: #5A6462;  /* Приглушенный текст */
+  --color-gold: #C9A769;        /* Золотой акцент (умеренный) */
+  
+  /* === Status colors (booking map) === */
+  --status-free: #4A7C59;       /* Свободен: темный зеленый, AA contrast */
+  --status-free-fill: #E8F4EC;  /* Заливка свободного */
+  --status-free-hover: #3A6749; /* Hover свободного */
+  
+  --status-reserved: #8B7355;   /* Забронирован: коричневый */
+  --status-reserved-fill: #F5F0E8;
+  --status-reserved-hover: #725D45;
+  
+  --status-sold: #8B4A4A;       /* Продан: темно-красный */
+  --status-sold-fill: #F5E8E8;
+  
+  /* === Surface colors === */
+  --surface-primary: #FFFFFF;
+  --surface-elevated: #FEFDFB;
+  --surface-overlay: rgba(30, 41, 39, 0.92);
+  
+  --border-color: #DDD8D0;
+  --border-light: #EAE6E0;
+  
+  /* === Fonts === */
+  --font-display: 'Grtsk Tera', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-text: 'Vela Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  
+  /* === Type scale (desktop, clamp for fluid) === */
+  --text-h1: clamp(2.75rem, 4vw + 1rem, 5rem);        /* 44–80px */
+  --text-h2: clamp(2rem, 3vw + 0.5rem, 3.5rem);       /* 32–56px */
+  --text-h3: clamp(1.5rem, 2vw + 0.5rem, 2.25rem);    /* 24–36px */
+  --text-lead: clamp(1.125rem, 1vw + 0.5rem, 1.5rem); /* 18–24px */
+  --text-body: 1rem;                                   /* 16px */
+  --text-small: 0.875rem;                              /* 14px */
+  --text-overline: 0.75rem;                            /* 12px */
+  
+  --lh-tight: 1.1;
+  --lh-heading: 1.2;
+  --lh-body: 1.6;
+  --lh-relaxed: 1.75;
+  
+  --tracking-tight: -0.02em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.02em;
+  --tracking-caps: 0.08em;
+  
+  /* === Spacing (8px grid) === */
+  --space-xs: 0.5rem;   /* 8px */
+  --space-sm: 1rem;     /* 16px */
+  --space-md: 1.5rem;   /* 24px */
+  --space-lg: 2rem;     /* 32px */
+  --space-xl: 3rem;     /* 48px */
+  --space-2xl: 4rem;    /* 64px */
+  --space-3xl: 6rem;    /* 96px */
+  --space-4xl: 8rem;    /* 128px */
+  --space-5xl: 12rem;   /* 192px */
+  
+  /* === Layout === */
+  --container-width: 1280px;
+  --container-padding: clamp(1rem, 4vw, 3rem);
+  --section-padding-y: clamp(3rem, 8vw, 8rem);
+  
+  /* === Radii (asymmetric "leaf" for cards) === */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-leaf: 40px 8px 40px 8px;      /* Асимметричный, для карточек */
+  --radius-leaf-alt: 8px 40px 8px 40px;  /* Альтернативный */
+  --radius-round: 50%;
+  
+  /* === Shadows === */
+  --shadow-sm: 0 1px 3px rgba(30, 41, 39, 0.08);
+  --shadow-md: 0 4px 12px rgba(30, 41, 39, 0.1);
+  --shadow-lg: 0 8px 24px rgba(30, 41, 39, 0.12);
+  --shadow-floating: 0 12px 32px rgba(30, 41, 39, 0.16);
+  
+  /* === Z-index === */
+  --z-base: 1;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-header: 300;
+  --z-overlay: 400;
+  --z-modal: 500;
+  
+  /* === Transitions === */
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-decel: cubic-bezier(0, 0, 0.2, 1);
+  --ease-accel: cubic-bezier(0.4, 0, 1, 1);
+  
+  --duration-fast: 150ms;
+  --duration-base: 240ms;
+  --duration-slow: 400ms;
+  --duration-reveal: 800ms;
+  --duration-zoom: 10s; /* Постоянный медленный zoom изображений */
+  
+  /* === Interactive === */
+  --tap-min: 44px;
+}
+
+/* === Mobile overrides (375px base) === */
+@media (max-width: 959px) {
+  :root {
+    --text-h1: clamp(1.75rem, 8vw, 2.75rem);  /* H1 меньше на 35% */
+    --text-h2: clamp(1.5rem, 6vw, 2rem);       /* H2 меньше на 20% */
+  }
+}
+
+/* === Reduced motion === */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 50ms;
+    --duration-base: 50ms;
+    --duration-slow: 50ms;
+    --duration-reveal: 1ms;
+    --duration-zoom: 0s;
+  }
+}
